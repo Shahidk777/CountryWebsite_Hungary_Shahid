@@ -1,14 +1,32 @@
+body{
+  font-family: Georgia;
+}
+
 .container{
     display: flex;
 }
 
+#aboutH{
+  text-align: center;
+  flex: 1;
+  justify-content: center;
+  font-size:25px;
+}
+
 #banner{
+    font-size: 40px;
     color: whitesmoke;
     text-align:center;
+    justify-content: center;
     margin:0 10px 0 10px;
     padding: 10px;
     flex: 1;
     background-color: rgb(91, 143, 91);
+}
+
+#national{
+  justify-content: center;
+    font-size: 30px;
 }
 
 
@@ -21,4 +39,28 @@ nav a{
   display:inline-block;
   width:20%;
   text-align:center;
+  font-size: 40px;
+  text-decoration: none;
+}
+
+#pic1{
+  flex: 1;
+  padding: 10px;
+  margin : 10px;
+}
+
+#pic1 img{
+  width: 700px;
+}
+
+
+#pic2{
+  flex: 1;
+  padding: 10px;
+  margin : 10px;
+}
+
+
+#pic2 img{
+  width: 700px;
 }
