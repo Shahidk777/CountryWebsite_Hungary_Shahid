@@ -7,9 +7,9 @@ body{
 }
 
 #aboutH{
-  text-align: center;
+  text-align: left;
   flex: 1;
-  justify-content: center;
+  justify-content: left;
   font-size:25px;
 }
 
@@ -21,7 +21,7 @@ body{
     margin:0 10px 0 10px;
     padding: 10px;
     flex: 1;
-    background-color: rgb(91, 143, 91);
+    background-color: seagreen;
 }
 
 #national{
@@ -91,4 +91,12 @@ nav a{
 
 #flag1 {
   font-size: 50px;
+}
+
+#aboutanthem {
+  font-size : 25px;
+}
+
+#aboutflag {
+  font-size : 25px;
 }
