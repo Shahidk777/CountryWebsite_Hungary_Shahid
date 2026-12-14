@@ -10,34 +10,44 @@
 </div>
 
 <div class = "container" id = "about">
-      <p> Some aspects about Hungary that will be presented in the website would be about the rich classical music Hungary has and their dance. <br>
-             Hungary has blended folk music with more western classical music into amazing melodies. <br>
-             for example Like Liszt’s: The Six Hungarian Rhapsodies and Johannes Brahms: Hungarian dance. <br>
+     <div id = "video"> <iframe width = 750px height = 350px src="https://www.youtube.com/embed/Yr7-n2XjQcM?si=mNswcnvWv9j7OmZR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+     </div>
+      
+      <div id = "video2"> 
+         <p>Some aspects about Hungary that will be presented in the website would be about the rich classical music Hungary has and their dance. <br>
+         Hungary has blended folk music with more western classical music into amazing melodies. <br>
+          for example Like Liszt’s: The Six Hungarian Rhapsodies and Johannes Brahms: Hungarian dance. <br>
       </p>
-</div>
-<div class = "container" id = "video"> 
-  <iframe width="560" height="315" src="https://www.youtube.com/embed/Yr7-n2XjQcM?si=mNswcnvWv9j7OmZR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+
 </div>
 
 <div class = "container" id = "dance">
-      <p> A traditional Hungarian dancing is called "csárdás" pronouced char-dash <br>
-        Hungarians usually do this style of dance at weddings, festivals and folk gatherings. <br>
+      <div id = "dance1">
+        <p> A traditional Hungarian dancing is called "csárdás" pronouced char-dash <br>
+        Hungarians usually do this style of dance at happy conventions like: weddings, festivals and folk gatherings. <br>
         Another hungarian dance style is called verbunkos- its also a music genre <br>
         It was created in the 1700s in the military and it was to prove that a soldier was llegible for the Austro-Hungarian army. <br>
       </p>
+    </div>
+
+    <div id = "dance2">
+      <img src = "hungarian dancing.jpg">
+    </div>
 </div>
 
-<div class = "container" id = "dancing" >
-  <img src = "hungarian dancing.jpg">
-</div>
 
 
 
 <style>
+
+  .container {
+  display: flex;
+}
+
 body {
       font-family: Georgia;
 }
-
 
 
 nav{
@@ -64,9 +74,29 @@ nav a{
 #about{
   text-align: left;
   flex: 1;
-  justify-content: center;
   font-size:25px;
 }
+
+#video{
+  margin: 15px;
+  padding: 15px;
+}
+
+#video2{
+  margin: 15px;
+  padding: 15px;
+}
+
+#dance1{
+  margin: 15px;
+  padding: 15px;
+}
+
+#dance2{
+  margin: 15px;
+  padding: 15px;
+}
+
 
 #culturetitle{
   font-size: 30px;

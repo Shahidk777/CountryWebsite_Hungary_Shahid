@@ -14,7 +14,7 @@ body{
 }
 
 #banner{
-    font-size: 40px;
+    font-size: 30px;
     color: whitesmoke;
     text-align:center;
     justify-content: center;
@@ -99,4 +99,17 @@ nav a{
 
 #aboutflag {
   font-size : 25px;
+}
+
+#lyrics{
+  justify-content: center;
+  flex: 1;
+  font-size: 25px;
+}
+
+#lyrics2{
+  justify-content: center;
+  flex: 1;
+  margin: 20px;
+  font-size: 25px;
 }
