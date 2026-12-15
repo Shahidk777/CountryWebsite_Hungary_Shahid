@@ -10,18 +10,25 @@
 </p>
 </div>
 
-<div class = "container">
-      <img src = "Chicken Paprikash (Paprikás Csirke.jpg">
-</div>
 
-<div class = "container">
-      <img src = "Hungarian Potato Paprika (Paprikás Krumpli)..jpg">
-</div>
 
-<div class = "container">
-      <img src = "paprika-vendor.jpg">
-</div>
 
+<div class="container" class = "card" >
+      <div id = "nonna">
+      <img src="paprika-vendor.jpg"Avatar" class="image">
+      <div class="overlay">My Nonna 😍</div>
+      </div>
+
+      <div id = "chicken">
+      <img src="Chicken Paprikash (Paprikás Csirke.jpg" alt="Avatar" class="image">
+      <div class="overlay">Yummy chicken paprikash</div>
+      </div>
+
+      <div  id = "potato">
+      <img src="Hungarian Potato Paprika (Paprikás Krumpli)..jpg"Avatar" class="image">
+      <div class="overlay">Hungarian Potato Paprika</div>
+      </div>
+</div>
 
 
 
@@ -51,6 +58,65 @@ nav a{
   font-size: 40px;
   text-decoration: none;
   flex: 1;
+}
+
+
+* {box-sizing: border-box}
+
+.container {
+position: relative;
+  width: 100%;
+  max-width: 750px;
+}
+
+.image {
+  display: block;
+  width: 100%;
+  height: 200px;
+}
+
+.overlay {
+  position: absolute;
+  bottom: 0;
+  background: rgb(0, 0, 0);
+  background: rgba(0, 0, 0, 0.5);
+  color: #f1f1f1;
+  width: 100%;
+  transition: .5s ease;
+  opacity:0;
+  color: white;
+  font-size: 20px;
+  padding: 20px;
+  text-align: center;
+}
+
+.container:hover .overlay {
+  opacity: 1;
+}
+
+.card{
+      flex:1;
+}
+
+#nonna{
+  margin: 15px;
+  padding: 15px;
+  text-align:center;
+justify-content: center;
+}
+
+#chicken{
+  margin: 15px;
+  padding: 15px;
+  text-align:center;
+justify-content: center;
+}
+
+#potato{
+  margin: 15px;
+  padding: 15px;
+  text-align:center;
+justify-content: center;
 }
 
 </style>
