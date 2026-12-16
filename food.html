@@ -5,6 +5,10 @@
       <a href = "architecture.html"> Architecture </a>
 </nav>
 
+<div class = "container" id = "foodtitle">
+  <h1> Yummyfood </h1>
+</div>
+
 <div class = "container" >
       <p> Another aspect about this country would be the spices like paprika and the foods like goulash. Hungary is known for its high quality paprika. They have a culture/tradition for making paprika since the 16th century. Hungarians use paprika in very popular and culturally important dishes like: Chicken Paprikash (Paprikás Csirke) and Hungarian Potato Paprika (Paprikás Krumpli). 
 </p>
@@ -61,12 +65,15 @@ nav a{
 }
 
 
-* {box-sizing: border-box}
-
-.container {
-position: relative;
-  width: 100%;
-  max-width: 750px;
+#foodtitle{
+  font-size: 30px;
+    color: whitesmoke;
+    text-align:center;
+    justify-content: center;
+    margin:0 10px 0 10px;
+    padding: 10px;
+    flex: 1;
+    background-color: darkred;
 }
 
 .image {
@@ -76,12 +83,10 @@ position: relative;
 }
 
 .overlay {
-  position: absolute;
   bottom: 0;
   background: rgb(0, 0, 0);
   background: rgba(0, 0, 0, 0.5);
   color: #f1f1f1;
-  width: 100%;
   transition: .5s ease;
   opacity:0;
   color: white;
@@ -94,9 +99,6 @@ position: relative;
   opacity: 1;
 }
 
-.card{
-      flex:1;
-}
 
 #nonna{
   margin: 15px;
