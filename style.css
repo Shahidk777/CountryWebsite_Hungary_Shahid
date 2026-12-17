@@ -1,3 +1,6 @@
+
+
+
 body{
   font-family: Georgia;
 }
@@ -7,9 +10,9 @@ body{
 }
 
 #aboutH{
-  text-align: left;
+  text-align: center;
   flex: 1;
-  justify-content: left;
+  justify-content: center;
   font-size:25px;
 }
 
@@ -48,22 +51,24 @@ body{
 
 
 nav{
-  padding:5px
+  padding:5px;
 }
 nav a{
   color:whitesmoke;
-  margin:0 10px 0 10px;
   display:inline-block;
   width:20%;
   text-align:center;
+  justify-content: center;
   font-size: 40px;
   text-decoration: none;
+  flex: 1;
 }
 
 #pic1{
   flex: 1;
   padding: 10px;
   margin : 10px;
+    text-align: center;
 }
 
 #pic1 img{
@@ -74,6 +79,7 @@ nav a{
   flex: 1;
   padding: 10px;
   margin : 10px;
+  text-align: center;
 }
 
 #pic2 img{
@@ -158,6 +164,22 @@ nav a{
 
 #aboutanthem {
   background-color: darkred;
+  margin : 10px;
+  text-align: center; 
+  justify-content: center;
+
+}
+
+#bg1 {
+  background-color: darkred;
+    padding: 20px;
+  margin : 10px;
+}
+
+
+#bg2 {
+  background-color: darkred;
+    padding: 20px;
   margin : 10px;
 }
 
